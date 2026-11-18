@@ -1,0 +1,3 @@
+[submodule "source book/Node.js-Design-Patterns-Fourth-Edition"]
+	path = source book/Node.js-Design-Patterns-Fourth-Edition
+	url = https://github.com/PacktPublishing/Node.js-Design-Patterns-Fourth-Edition.git
