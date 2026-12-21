@@ -43,13 +43,6 @@ function concatFiles(...args) {
     const paths = args.slice(0, -2);
     const [ dest, cb] = args.slice(-2);
 
-    if(paths.length === 0 || paths === undefined) {
-        writeFile(dest, '', (err) => {
-            if(err) return cb(err);
-            cb(null);
-        });
-        return;
-    }
 
   let count = 0;
   let contents = []
